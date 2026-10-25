@@ -41,9 +41,9 @@
  * 2. Recursive call: `return n * fact(n - 1);`
  */
 
-import java.util.Scanner;
 
-public class factorial {
+
+public class Q6_factorial {
 
     // Iterative Approach
     public static long fact(int num) {

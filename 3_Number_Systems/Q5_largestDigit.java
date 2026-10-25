@@ -30,7 +30,7 @@
  * 3. Loop khatam hone ke baad `maxDigit` return karo.
  */
 
-public class largestDigit {
+public class Q5_largestDigit {
 
     public static int findLargestDigit(int n) {
         // Agar number negative hai toh use positive bana lo

@@ -33,7 +33,7 @@
  * 3. Return `count`
  */
 
-public class CountOddDigits {
+public class Q2_CountOddDigits {
 
     public static int countOddDigits(int n) {
         n = Math.abs(n);

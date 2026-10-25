@@ -29,7 +29,7 @@
  * 3. Check karo `original == rev`.
  */
 
-public class palindrom {
+public class Q4_palindrom {
 
     public static boolean isPalindrome(int n) {
         // Negative numbers are not palindrome (e.g. -121 != 121-)

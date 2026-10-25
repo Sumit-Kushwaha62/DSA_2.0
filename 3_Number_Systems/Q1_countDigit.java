@@ -40,7 +40,7 @@
  * 3. Alternate Trick: `(int) Math.log10(Math.abs(n)) + 1` (for n > 0)
  */
 
-public class countDigit {
+public class Q1_countDigit {
 
     // Count total number of digits in n
     public static int countTotalDigits(int n) {
@@ -59,29 +59,9 @@ public class countDigit {
         return count;
     }
 
-    // Count how many digits in n evenly divide n
-    public static int countDividingDigits(int n) {
-        int original = Math.abs(n);
-        int temp = original;
-        int count = 0;
-
-        while (temp != 0) {
-            int digit = temp % 10;
-            // Prevent division by zero and check if digit evenly divides original
-            if (digit != 0 && original % digit == 0) {
-                count++;
-            }
-            temp = temp / 10;
-        }
-
-        return count;
-    }
-
     public static void main(String[] args) {
         int n = 7789;
         System.out.println("Total digits in " + n + ": " + countTotalDigits(n)); // Expected: 4
 
-        int num = 12;
-        System.out.println("Digits of " + num + " that divide " + num + ": " + countDividingDigits(num)); // Expected: 2
     }
 }

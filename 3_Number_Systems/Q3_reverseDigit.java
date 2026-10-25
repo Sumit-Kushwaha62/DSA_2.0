@@ -33,7 +33,7 @@
  * Output: 321
  */
 
-public class reverseDigit {
+public class Q3_reverseDigit {
 
     public static int reverse(int n) {
         int rev = 0;
