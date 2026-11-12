@@ -45,7 +45,7 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
-public class divisorsOfNumber {
+public class Q11_divisorsOfNumber {
 
     // Approach 1: Simple O(N) approach
     public static void printDivisorsSimple(int n) {

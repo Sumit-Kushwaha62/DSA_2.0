@@ -58,3 +58,12 @@ public class Q2_CountOddDigits {
         System.out.println("Number of odd digits in " + num2 + ": " + countOddDigits(num2)); // Expected: 0
     }
 }
+
+
+
+
+
+
+
+
+

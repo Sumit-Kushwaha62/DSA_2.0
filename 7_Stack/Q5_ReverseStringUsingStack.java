@@ -1,6 +1,6 @@
 //package 10_Stack;
 
-public class ReverseStringUsingStack {
+public class Q4_ReverseStringUsingStack {
 
     public static void reverse(String str){
         int idx = 0;

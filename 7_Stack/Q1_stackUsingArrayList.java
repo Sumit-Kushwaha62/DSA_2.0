@@ -1,9 +1,10 @@
-//package 10_Stack;
-// Imlimenting stack using ArrayList:
+
+// <<<<<<<<<<<<<<<<-------Imlimenting stack using ArrayList------->>>>>>>>>>>>>>>>>>>
+
 
 import java.util.ArrayList;
 
-public class stackUsingArrayList {
+public class Q1_stackUsingArrayList {
 
     static class Stack {
         static ArrayList<Integer> list = new ArrayList<>();
@@ -48,7 +49,6 @@ public class stackUsingArrayList {
         while (!s.isEmpty()) {
             System.out.println(s.peek());
             s.pop();
-        
 
         }
 

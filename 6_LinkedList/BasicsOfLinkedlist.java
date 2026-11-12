@@ -3,6 +3,8 @@
 import java.util.LinkedList;
 
 public class BasicsOfLinkedlist {
+
+    // Creation of LinkedList
     public static class Node {
         int data;
         Node next;
@@ -17,7 +19,7 @@ public class BasicsOfLinkedlist {
     public static Node tail;
     public static int size;
 
-    // Printing the values of LL
+    // Traversel on LinkedList: 
     public void print() {
         if (head == null) {
             System.out.println("Linkedlist is Empty!!");
@@ -45,10 +47,9 @@ public class BasicsOfLinkedlist {
 
     }
 
-    /*
-     * Operations of Linkedlist:
-     * 1>> Add at First Possition of LL
-     */
+    // <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Operations on LinkedList >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+   // ***********************1>> Add at First Possition of LL************************
+     
     public static void addAtFirst(int data) {
         Node newNode = new Node(data);
         if (head == null) {
@@ -108,12 +109,13 @@ public class BasicsOfLinkedlist {
     }
 
 
-    // Remove at node
+    // Remove at node-middel
 
     // Remove at last
 
 
-     // searching - iterative and recursive: 
+     // Size of linkedlist
+     // Print LinkedList: 
     
 
     public static void main(String[] args) {

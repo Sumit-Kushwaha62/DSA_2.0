@@ -2,6 +2,22 @@
 import java.util.*;
 
 public class reverseOfanArrayList {
+
+    // public static void swap(ArrayList<Integer> list){
+    //     int temp = 0;
+    //     int s = list.get(0);
+    //     int e = list.get(list.size()-1);
+    //     for(int i = 0; i<list.size(); i++){
+    //         temp = list.get(e);
+    //         list.set(e, list.get(0)); 
+    //         list.set(e, list.get(s));
+    //     }
+    // }
+
+
+
+
+    
     public static void main(String[] args) {
         ArrayList<Integer> list = new ArrayList<>();
 

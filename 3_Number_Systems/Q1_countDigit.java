@@ -59,9 +59,31 @@ public class Q1_countDigit {
         return count;
     }
 
+
+
+    public static int countTotalDigits1(int n){
+        int count = 0;
+
+    if(n == 0){
+        return 1;
+    }
+    n = Math.abs(n);
+
+     count = 0;
+
+    while(n != 0){
+         n = n/10;
+        if(n % 2 != 0){
+            count++;
+        }
+        
+
+    }
+    return count;
+    }
     public static void main(String[] args) {
         int n = 7789;
-        System.out.println("Total digits in " + n + ": " + countTotalDigits(n)); // Expected: 4
+        System.out.println("Total digits in " + n + ": " + countTotalDigits1(n)); // Expected: 4
 
     }
 }

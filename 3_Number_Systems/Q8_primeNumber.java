@@ -33,7 +33,7 @@
  * Time Complexity: O(sqrt(N))
  */
 
-public class primeNumber {
+public class Q8_primeNumber {
 
     public static boolean isPrime(int n) {
         if (n <= 1) {

@@ -3,7 +3,7 @@
 
 import java.util.*;
 
-public class stackUsingJCF {
+public class Q3_stackUsingJCF {
     public static void main(String[] args) {
         Stack<Integer> s = new Stack<>();
 

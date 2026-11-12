@@ -117,10 +117,36 @@ Generate Parentheses (LeetCode 22)
 Decode String (LeetCode 394)
 
 
- 
+
+26-10 = core java Reverse
 
 
 
+
+1>> IF the sylbus is not define >> - RS : 
+2>> Direction --> Blood relations --> Seatting arrangemetes:: 
+
+
+
+
+
+
+>>> There is  a few correction required fix this::
+
+
+1. sabhi topics ko ek saath rakho direction and blood relation ka data last page pr bhi added hai isse fix kro 
+
+2. seating arrangement ke notes ko thoda update kro like -- 
+
+        single row me ek row banao aur image add kro cerclular me round table add kro so that notes more clean understable lage 
+
+
+
+
+
+## How to return arrays as answer at the end of the program:
+
+## how to return and arrays output using arraylist: 
 
 
 

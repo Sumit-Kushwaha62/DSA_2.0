@@ -4,6 +4,24 @@ import java.util.ArrayList;
 
 public class Q1_BasicOfArrayList {
 
+    public static void print(ArrayList<Integer> list){
+        for(int i = 0; i<list.size(); i++){
+            System.out.print(list.get(i)+" ");
+
+        }
+    }
+
+
+    public static int search(ArrayList<Integer> list, int target){
+        for(int i = 0; i<list.size(); i++){
+            if(list.get(i) == target){
+                return i;
+
+            }
+        }
+        return -1;
+    }
+
     public static void main(String[] args) {
         ArrayList<Integer> list = new ArrayList<>();
 
@@ -12,7 +30,13 @@ public class Q1_BasicOfArrayList {
         list.add(3);
         list.add(4);
 
-        System.out.println(list);
+        // print(list);
+        // System.out.println(list);
+
+
+        // Search:
+        System.out.println(search(list, 2));
+        
 
         // Get Operation
 
@@ -36,10 +60,7 @@ public class Q1_BasicOfArrayList {
 System.out.println(list.size());
 
 // Loops on arraylist
-
-for(int i = 0; i<list.size(); i++){
-    System.out.print(list.get(i)+" ");
-}
+print(list);
 
     }
 

@@ -1,6 +1,6 @@
 //package 10_Stack;
 // Stack implimention by LinkedList:
-public class stackUsingLinkedList {
+public class Q2_stackUsingLinkedList {
 
     static class Node {
         int data;
