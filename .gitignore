@@ -30,3 +30,7 @@ replay_pid*
 bin/
 out/
 target/
+
+
+# User Specific files
+track.txt
